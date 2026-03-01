@@ -1,0 +1,22 @@
+{
+  "channelId": "UC-ImLFXGIe2FC4Wo5hOodnw",
+  "channelTitle": "Veritasium",
+  "fetchedAt": "2026-03-01T06:49:14.488Z",
+  "videoCount": 1,
+  "videos": [
+    {
+      "id": "xrLcKXiCfI4",
+      "title": "Please Unsubscribe!",
+      "description": "My real channel is youtube.com/1veritasium\nIf you want to see great science videos then please subscribe to that channel, not this one. And it would be great if you could let me know how you came to be subscribed to this channel. Thanks!",
+      "transcript": null,
+      "duration": "PT1M51S",
+      "durationSeconds": 111,
+      "releaseDate": "2013-11-08T07:34:30Z",
+      "viewCount": 21517,
+      "likeCount": 432,
+      "commentCount": 116,
+      "videoUrl": "https://www.youtube.com/watch?v=xrLcKXiCfI4",
+      "thumbnail": "https://i.ytimg.com/vi/xrLcKXiCfI4/hqdefault.jpg"
+    }
+  ]
+}

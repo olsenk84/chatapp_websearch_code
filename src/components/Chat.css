@@ -775,6 +775,22 @@
   color: #6ee7b7;
 }
 
+/* JSON chip — "File Loaded: filename.json" (Task 3) */
+.json-chip.json-chip-loaded .csv-chip-name {
+  font-weight: 600;
+}
+.json-chip.json-chip-loaded {
+  background: rgba(96, 165, 250, 0.1);
+  border-color: rgba(96, 165, 250, 0.35);
+}
+.json-chip.json-chip-loaded .csv-chip-name,
+.json-chip.json-chip-loaded .csv-chip-meta {
+  color: rgba(147, 197, 253, 0.95);
+}
+.json-chip.json-chip-loaded .csv-chip-meta {
+  color: rgba(147, 197, 253, 0.7);
+}
+
 /* CSV badge on sent user messages */
 
 .msg-csv-badge {
@@ -957,6 +973,167 @@
   color: rgba(255, 255, 255, 0.45);
   text-transform: uppercase;
   margin: 0 0 0.6rem 0.5rem;
+}
+
+/* ── Task 5: YouTubePlot (metric vs time line chart) ─────────────────────── */
+.youtube-plot-wrap {
+  margin: 1rem 0 0.4rem;
+  padding: 1rem 0.5rem 0.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.youtube-plot-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.youtube-plot-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: rgba(255, 255, 255, 0.45);
+  text-transform: uppercase;
+  margin: 0 0 0 0.5rem;
+}
+.youtube-plot-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+.youtube-plot-btn {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.75rem;
+  padding: 0.35rem 0.65rem;
+  background: rgba(129, 140, 248, 0.2);
+  border: 1px solid rgba(129, 140, 248, 0.4);
+  border-radius: 8px;
+  color: #a5b4fc;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+.youtube-plot-btn:hover {
+  background: rgba(129, 140, 248, 0.35);
+  border-color: rgba(129, 140, 248, 0.6);
+}
+.youtube-plot-fullscreen {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+.youtube-plot-fullscreen-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  cursor: pointer;
+}
+.youtube-plot-fullscreen-content {
+  position: relative;
+  z-index: 1001;
+  max-width: 95vw;
+  max-height: 90vh;
+  width: 800px;
+  padding: 1rem;
+  background: rgba(15, 23, 42, 0.98);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.5);
+}
+/* Legacy class names for MetricVsTimeChart (if still used elsewhere) */
+.metric-vs-time-chart-wrap {
+  margin: 1rem 0 0.4rem;
+  padding: 1rem 0.5rem 0.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.metric-vs-time-chart-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.5rem; }
+.metric-vs-time-chart-label { font-size: 0.78rem; font-weight: 600; color: rgba(255, 255, 255, 0.45); margin: 0 0 0 0.5rem; }
+.metric-vs-time-chart-actions { display: flex; gap: 0.5rem; }
+.metric-vs-time-chart-btn { font-size: 0.75rem; padding: 0.35rem 0.65rem; background: rgba(129, 140, 248, 0.2); border: 1px solid rgba(129, 140, 248, 0.4); border-radius: 8px; color: #a5b4fc; cursor: pointer; }
+
+/* ── Task 6: VideoCard (thumbnail, title, channel; click opens in new tab) ─── */
+.video-card {
+  display: inline-block;
+  max-width: 320px;
+  margin: 0.5rem 0;
+  padding: 0;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+.video-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+.video-card-thumb {
+  width: 100%;
+  aspect-ratio: 16/9;
+  background: rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+.video-card-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.video-card-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  color: rgba(255, 255, 255, 0.3);
+}
+.video-card-body {
+  padding: 0.6rem 0.75rem 0.5rem;
+}
+.video-card-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  line-height: 1.3;
+  margin-bottom: 0.25rem;
+}
+.video-card-channel {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.55);
+  margin-bottom: 0.2rem;
+}
+.video-card-hint {
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+/* ── Task 4: Generated image in chat ─────────────────────────────────────── */
+.chat-generated-image {
+  margin: 0.75rem 0;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  max-width: 100%;
+}
+.chat-generated-image img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
 }
 
 /* ── Empty state ─────────────────────────────────────────────────────────── */

@@ -13,6 +13,8 @@
 
 # misc
 .DS_Store
+
+# env files — do not commit; may contain API keys (Gemini, YouTube, OpenAI, etc.)
 .env
 .env.local
 .env.development.local

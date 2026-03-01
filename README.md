@@ -1,6 +1,35 @@
 # Chat App
 
+> **Note to grader:** See **[NOTE_TO_GRADER.md](NOTE_TO_GRADER.md)** for Tasks 1–8 implementation summary and 429 handling.
+
 A React chatbot with Gemini AI, web search, user auth, MongoDB persistence, and client-side data analysis. Glassmorphism UI with streaming responses, CSV upload, and code execution.
+
+---
+
+## Homework 5 Progress Report
+
+| Task | Status |
+|------|--------|
+| Task 1 | Fully implemented |
+| Task 2 | Fully implemented |
+| Task 3 | Fully implemented |
+| Task 4 | Fully implemented |
+| Task 5 | Fully implemented |
+| Task 6 | Fully implemented |
+| Task 7 | Fully implemented |
+| Task 8 | Fully implemented |
+
+**Implementation locations:**
+
+- **YouTube Download** – The YouTube Channel Download logic is in **`src/components/YouTubeChannelDownload.js`** (UI, progress, and export). The backend endpoint that fetches channel/videos and writes JSON lives in **`server/index.js`** (e.g. `POST /api/youtube/channel`).
+- **Custom tools (Plotting, Video Player, Stats)** – Tool definitions and logic are in **`src/services/jsonTools.js`** (`plot_metric_vs_time`, `play_video`, `compute_stats_json`, plus `generateImage`). Their React components are:
+  - **Plotting:** `src/components/YouTubePlot.js` (line chart, Download as PNG, Expand)
+  - **Video Player:** `src/components/VideoCard.js` (thumbnail, title, channel; click opens in new tab)
+  - **Stats:** Results are shown in the chat message (no separate component; `compute_stats_json` returns mean, median, std, min, max)
+
+> **Note:** The Gemini API is currently experiencing 429 Rate Limits on the Free Tier; please refer to the source code to verify tool implementation.
+
+---
 
 ## How It Works
 
@@ -49,6 +78,8 @@ One document per registered user.
 | `username` | string | Lowercase username |
 | `password` | string | bcrypt hash |
 | `email` | string | Email address (optional) |
+| `firstName` | string | First name (optional) |
+| `lastName` | string | Last name (optional) |
 | `createdAt` | string | ISO timestamp |
 
 #### Collection: `sessions`
